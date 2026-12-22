@@ -2,7 +2,7 @@
 
 Kernal Studio is a desktop IDE for creating Commodore 64 programs. It brings everything together in one application: write your code, build it, run it in the built-in emulator, and debug it.
 
-<img width="1920" height="1029" alt="image" src="https://github.com/user-attachments/assets/e7e9a7aa-e978-4615-93e2-b6f50e91f5a4" />
+<img width="1918" height="1029" alt="image" src="https://github.com/user-attachments/assets/3d0648f4-65af-4853-b4a1-ed448cd6be11" />
 
 ## Status: incubating
 
